@@ -84,7 +84,8 @@ SELECT
     T1."PriceAfVAT" AS "NetUnitPrice", 
     T1."PriceBefDi" AS "PriceBeforeDiscount",
     ITM."ItmsGrpCod",
-    T1."CogsOcrCod" AS "COGSBranch"
+    T1."CogsOcrCod" AS "COGSBranch",
+    T1."TreeType" AS "DocTreeType"
 FROM ${dbCreds.CompanyDB}.OINV T0
 INNER JOIN ${dbCreds.CompanyDB}.INV1 T1 
     ON T0."DocEntry" = T1."DocEntry"

@@ -214,6 +214,8 @@ const startServer = () => {
     //w TypeORM
     app.use(`${customBaseURI}/qc-item-group`, qcItemGroupRoutes);
 
+    require("../routes/bom.routes.js")(app);
+
     //Global Error Handler
     app.use(errorHandler);
 

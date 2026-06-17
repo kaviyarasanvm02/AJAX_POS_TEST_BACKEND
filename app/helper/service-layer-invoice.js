@@ -76,6 +76,7 @@ exports.createInvoice = async(request, cookie) => {
     }
 
     const response = await serviceLayerAPI.post(serviceLayerURI, request);
+    
 
     if(response.data) {
       return response.data;
